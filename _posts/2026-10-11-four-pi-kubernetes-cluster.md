@@ -84,3 +84,32 @@ Final Thoughts
 If you have a spare Raspberry Pi or two gathering dust, build a cluster. The entire project cost me very little beyond the two secondhand boards, and I have learned more from diagnosing and configuring this physical cluster than I ever could have from purely reading Kubernetes documentation.
 
 Have you built a homelab cluster or experimented with K3s? Let me know what services you're running in the comments below!
+<div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
+
+<script>
+(function() {
+  var overlay = document.getElementById('lightbox');
+  var overlayImg = document.getElementById('lightbox-img');
+  function openLightbox(src, alt) {
+    overlayImg.src = src;
+    overlayImg.alt = alt || '';
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    overlay.classList.remove('open');
+    overlayImg.src = '';
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.post-content img').forEach(function(img) {
+    if (img.closest('.lightbox-overlay')) return;
+    img.addEventListener('click', function() {
+      openLightbox(img.currentSrc || img.src, img.alt);
+    });
+  });
+  overlay.addEventListener('click', closeLightbox);
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+})();
+</script>

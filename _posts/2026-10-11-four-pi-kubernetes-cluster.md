@@ -84,6 +84,12 @@ Final Thoughts
 If you have a spare Raspberry Pi or two gathering dust, build a cluster. The entire project cost me very little beyond the two secondhand boards, and I have learned more from diagnosing and configuring this physical cluster than I ever could have from purely reading Kubernetes documentation.
 
 Have you built a homelab cluster or experimented with K3s? Let me know what services you're running in the comments below!
+
+## Links
+
+- Project: [K3s Cluster](https://sidhantkumar0.github.io/portfolio/k3s-cluster)
+- GitHub: [K3s docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/K3s)
+
 <div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
 
 <script>

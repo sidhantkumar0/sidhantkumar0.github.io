@@ -31,6 +31,12 @@ Two things went wrong along the way, and both were worth learning from. The firs
 It is a small thing, and it is the part of the cluster I actually look at every day. A sensor you can see working beats a dashboard full of cluster metrics you never open. And it started as a class kit in a drawer, which is a good reminder that the parts you already own are sometimes the answer.
 
 The sensor runs on the four Pi cluster I wrote about here: [From Dusty Drawer to Tiny Cloud](https://sidhantkumar0.github.io/2026-10-11/four-pi-kubernetes-cluster). The exporter code and the cluster setup are on GitHub: [Sidhants-Homelab](https://github.com/sidhantkumar0/Sidhants-Homelab).
+
+## Links
+
+- Project: [Arduino Temperature & Humidity Sensor](https://sidhantkumar0.github.io/portfolio/arduino-sensor)
+- GitHub: [K3s docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/K3s)
+
 <div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
 
 <script>

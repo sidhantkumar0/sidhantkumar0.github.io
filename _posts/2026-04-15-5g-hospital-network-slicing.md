@@ -56,6 +56,12 @@ The project won the Best Video Award at the Capstone Showcase, which was a great
 If there is one thing I took away from it, it's this: I learned more about how 5G actually works by building a core, breaking a network, and fixing it again than I ever could have from reading about it. Theory tells you slicing should work. Watching an ICU slice survive a flood tells you it does.
 
 The code lives here: https://github.com/sidhantkumar0/CAPSTONE-5G-SLICES
+
+## Links
+
+- Project: [Virtualized 5G Network Slicing](https://sidhantkumar0.github.io/portfolio/5g-slicing)
+- GitHub: [CAPSTONE-5G-SLICES](https://github.com/sidhantkumar0/CAPSTONE-5G-SLICES)
+
 <div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
 
 <script>

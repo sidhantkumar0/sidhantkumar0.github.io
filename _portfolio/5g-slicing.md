@@ -15,3 +15,4 @@ tags: [5G, Networking, Capstone]
 - Simulated a DDoS attack from a third UE through the 5G tunnel — the shared slice congested while the isolated URLLC slice stayed fully operational
 - UDP load testing with iperf3 (bitrate, jitter, packet loss) from 10 to 110 parallel streams
 - [View project](https://github.com/sidhantkumar0/CAPSTONE-5G-SLICES)
+- [Blog post](https://sidhantkumar0.github.io/2026-04-15/5g-hospital-network-slicing)

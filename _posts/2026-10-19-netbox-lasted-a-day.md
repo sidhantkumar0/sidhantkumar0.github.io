@@ -32,3 +32,8 @@ Final Thoughts
 Try the big tools. That part I don't regret. You learn a lot from installing something properly, even if you end up deleting it. But match the tool to the size of the problem. A shelf of Pis doesn't need data centre software, and deleting a tool that doesn't fit isn't failure, it's the decision.
 
 The lesson stuck with me: the right tool is the one you actually use.
+
+## Links
+
+- Project: [K3s Cluster](https://sidhantkumar0.github.io/portfolio/k3s-cluster)
+- GitHub: [K3s docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/K3s)

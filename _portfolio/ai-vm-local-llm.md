@@ -12,4 +12,5 @@ tags: [Local AI, Ollama, Proxmox]
 - Notes live in TriliumNext, read through RAG, synced every hour by a script
 - The fix that made it work was cleaning the Trilium export into plain sentences, not a better model
 - Qwen2.5:3b is the fast daily retriever, Qwen2.5:4b is best for complex questions
+- [Docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/Local-AI)
 - [Blog post](https://sidhantkumar0.github.io/2026-12-03/why-my-homelab-ai-kept-getting-ips-wrong)

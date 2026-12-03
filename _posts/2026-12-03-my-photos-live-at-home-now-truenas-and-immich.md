@@ -78,6 +78,12 @@ I tried turning an old Acer tablet into a photo frame with Immich Kiosk. The tab
 
 A single disk NAS is fine when the backup is a plain copy you can read anywhere. Rebuilding albums by hand is slow, but it means you only keep what you actually want. And three copies, in three places, is what lets you walk away from the cloud.
 
+
+## Links
+
+- Project: [TrueNAS and Immich](https://sidhantkumar0.github.io/portfolio/truenas)
+- GitHub: [TrueNAS docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/TrueNAS)
+
 <div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
 
 <script>

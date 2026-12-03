@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Why My Homelab AI Kept Getting IPs Wrong"
+title: "I Trusted AI With My Network. Here's What Went Wrong"
 date: 2026-12-03
 tags: [Local AI, Ollama, Proxmox, Homelab]
 feature-img: "/assets/openwebui-chat.png"
@@ -95,6 +95,12 @@ It also does not know live status. It knows what should be running, from my note
 RAG works, on CPU only, with no cloud. Clean markdown matters more than model choice at this size. Qwen2.5:3b is the fast daily retriever, Qwen2.5:4b is best for complex questions, and more cores did not fix the speed problem.
 
 I will keep using it for simple lookups. And I will keep my notes clean, because that is what actually made it answer.
+
+
+## Links
+
+- Project: [Local AI on Proxmox](https://sidhantkumar0.github.io/portfolio/ai-vm-local-llm)
+- GitHub: [Local AI docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/Local-AI)
 
 <div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
 

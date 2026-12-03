@@ -25,3 +25,65 @@ That same Pi also runs Pi-hole. It does DNS for the house now, blocks ads and tr
 Then there is Homer. It is one page with links to everything, Headlamp, Grafana, Trilium, Pi-hole, Immich, AI Chat, Proxmox, TrueNAS, and the Homelab-Controller. I open one address and I am where I need to be. It is quick and easy, and it uses almost nothing, so it costs the cluster nothing to run. That matters on four Raspberry Pis.
 
 Small changes, but they change how the lab feels. Before, every service was a tunnel or an IP I had to remember. Now it is a page I open every day, from my phone or my laptop, anywhere.
+
+<style>
+/* Click to enlarge test: fullscreen overlay for this post's pictures. */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  cursor: zoom-out;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+.lightbox-overlay.open {
+  display: flex;
+}
+.post-content .lightbox-overlay img {
+  width: auto;
+  height: auto;
+  max-width: 96vw;
+  max-height: 92vh;
+  aspect-ratio: auto;
+  object-fit: fill;
+  border-radius: 10px;
+  margin: 0;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+.post-content img.post-img-natural {
+  cursor: zoom-in;
+}
+</style>
+
+<div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
+
+<script>
+(function() {
+  var overlay = document.getElementById('lightbox');
+  var overlayImg = document.getElementById('lightbox-img');
+  function openLightbox(src, alt) {
+    overlayImg.src = src;
+    overlayImg.alt = alt || '';
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    overlay.classList.remove('open');
+    overlayImg.src = '';
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.post-content img.post-img-natural').forEach(function(img) {
+    img.addEventListener('click', function() {
+      openLightbox(img.currentSrc || img.src, img.alt);
+    });
+  });
+  overlay.addEventListener('click', closeLightbox);
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+})();
+</script>

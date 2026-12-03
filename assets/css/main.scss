@@ -166,3 +166,15 @@ h1.title,
 .subtitle {
   text-shadow: none;
 }
+
+/* Pictures at their natural shape: no forced box, no empty letterbox bars.
+   Use class="post-img-natural" on an image in a post when its shape is
+   very different from the others, so it shows fully without a big empty box. */
+.post-content img.post-img-natural {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: fill;
+  border-radius: 10px;
+  margin: 0 0 1.5rem;
+}

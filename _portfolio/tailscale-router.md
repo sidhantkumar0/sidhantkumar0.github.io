@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Tailscale Subnet Router
-feature-img: "/assets/tailscale-ping-test.png"
-img: "/assets/tailscale-ping-test.png"
+feature-img: "/assets/tailscale-icon.png"
+img: "/assets/tailscale-icon.png"
 date: 2 December 2026
 tags: [Tailscale, Networking, Homelab]
 ---

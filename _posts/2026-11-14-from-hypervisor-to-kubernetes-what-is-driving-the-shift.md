@@ -48,3 +48,8 @@ Sources:
 - Channel Dive, CloudBolt VMware survey: https://www.channeldive.com/news/broadcom-vmware-migrations-costs-cloudbolt-report/812735/
 - The Register, Gartner on leaving VMware: https://www.theregister.com/virtualization/2026/05/12/quit-vmware-and-youll-emerge-with-more-complex-and-less-capable-infrastructure/5238442
 - TechTarget, enterprises moving to OpenShift Virtualization: https://www.techtarget.com/news/Enterprises-fleeing-Broadcom-move-to-OpenShift-Virtualization/857133/
+
+## Links
+
+- Project: [K3s Cluster](https://sidhantkumar0.github.io/portfolio/k3s-cluster)
+- GitHub: [K3s docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/K3s)

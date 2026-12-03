@@ -56,3 +56,32 @@ The project won the Best Video Award at the Capstone Showcase, which was a great
 If there is one thing I took away from it, it's this: I learned more about how 5G actually works by building a core, breaking a network, and fixing it again than I ever could have from reading about it. Theory tells you slicing should work. Watching an ICU slice survive a flood tells you it does.
 
 The code lives here: https://github.com/sidhantkumar0/CAPSTONE-5G-SLICES
+<div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
+
+<script>
+(function() {
+  var overlay = document.getElementById('lightbox');
+  var overlayImg = document.getElementById('lightbox-img');
+  function openLightbox(src, alt) {
+    overlayImg.src = src;
+    overlayImg.alt = alt || '';
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    overlay.classList.remove('open');
+    overlayImg.src = '';
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.post-content img').forEach(function(img) {
+    if (img.closest('.lightbox-overlay')) return;
+    img.addEventListener('click', function() {
+      openLightbox(img.currentSrc || img.src, img.alt);
+    });
+  });
+  overlay.addEventListener('click', closeLightbox);
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+})();
+</script>

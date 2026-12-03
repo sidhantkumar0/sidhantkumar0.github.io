@@ -12,3 +12,4 @@ tags: [Kubernetes, Raspberry Pi, Homelab]
 - Headlamp dashboard for a visual cluster view
 - Also hosts TriliumNext for notes, links, and IP ranges
 - [Docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/K3s)
+- [Blog post](https://sidhantkumar0.github.io/2026-10-11/four-pi-kubernetes-cluster)

@@ -10,7 +10,8 @@
   display: block;
   width: 100%;
   aspect-ratio: 1.3333;
-  object-fit: contain;
+  object-fit: cover;
+  background: #F1F5F9;
 }
 
 // Tighter portfolio grid: small gutters instead of space-around,
@@ -89,7 +90,8 @@
   display: block;
   width: 100%;
   aspect-ratio: 1.3333;
-  object-fit: contain;
+  object-fit: cover;
+  background: #F1F5F9;
 }
 .home-card-title {
   display: block;

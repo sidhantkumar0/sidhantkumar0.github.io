@@ -59,6 +59,16 @@ Small changes, but they change how the lab feels. Before, every service was a tu
 }
 </style>
 
+
+## Links
+
+- Project: [Tailscale Subnet Router](https://sidhantkumar0.github.io/portfolio/tailscale-router)
+- Project: [Pi-hole](https://sidhantkumar0.github.io/portfolio/pihole)
+- Project: [Homer Dashboard](https://sidhantkumar0.github.io/portfolio/homer)
+- GitHub: [Tailscale docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/Tailscale)
+- GitHub: [Pi-hole docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/Pi-hole)
+- GitHub: [Homer docs](https://github.com/sidhantkumar0/Sidhants-Homelab/tree/main/Homer)
+
 <div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
 
 <script>
